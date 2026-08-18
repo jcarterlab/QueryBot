@@ -8,8 +8,6 @@ This project provides a minimal RAG chatbot that answers questions using informa
 
 The chatbot is **stateless**: each question is processed independently without appending conversation history to the LLM prompt. This reduces token usage and keeps inference costs low, making the architecture suitable for lightweight deployments and high-volume use cases.
 
-The application can be deployed to platforms such as Hugging Face Spaces and adapted to different knowledge bases and use cases.
-
 **Tech stack:** Python · Gradio · Google Gemini · Notion · Supabase
 
 ## Features
